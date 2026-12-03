@@ -1,0 +1,134 @@
+<mxfile host="app.diagrams.net" modified="2026-12-02T22:25:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+  <diagram id="seq-u4-e02-isai-rf05" name="Secuencia_RF05_ConfirmarHorario">
+    <mxGraphModel dx="1200" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title Banner -->
+        <mxCell id="title" value="Diagrama de Secuencia Acotado (U4-E02) — RF-05: Confirmación y visualización de horario armado" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="100" y="20" width="920" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Lifelines -->
+        <!-- 1. Actor: Estudiante -->
+        <mxCell id="ll_actor" value="Estudiante" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;size=50;fillColor=#F8FAFC;strokeColor=#1B365D;fontStyle=1;fontSize=12;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="100" y="70" width="50" height="710" as="geometry" />
+        </mxCell>
+
+        <!-- 2. Boundary: :InterfazHorario -->
+        <mxCell id="ll_ui" value=":InterfazHorario" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};size=45;fillColor=#FEF2F2;strokeColor=#991B1B;fontStyle=1;fontSize=12;fontColor=#991B1B;" vertex="1" parent="1">
+          <mxGeometry x="290" y="70" width="150" height="710" as="geometry" />
+        </mxCell>
+
+        <!-- 3. Control: :SolicitudInscripcion -->
+        <mxCell id="ll_ctrl" value=":SolicitudInscripcion" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};size=45;fillColor=#F8FAFC;strokeColor=#1B365D;fontStyle=1;fontSize=12;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="560" y="70" width="160" height="710" as="geometry" />
+        </mxCell>
+
+        <!-- 4. Entity: :HorarioConfrimado -->
+        <mxCell id="ll_ent" value=":HorarioConfrimado" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};size=45;fillColor=#F8FAFC;strokeColor=#1B365D;fontStyle=1;fontSize=12;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="850" y="70" width="160" height="710" as="geometry" />
+        </mxCell>
+
+        <!-- Activation Bars -->
+        <mxCell id="act_ui" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FEE2E2;strokeColor=#991B1B;" vertex="1" parent="1">
+          <mxGeometry x="360" y="150" width="10" height="580" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_ctrl" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#E2E8F0;strokeColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="635" y="195" width="10" height="500" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_ent" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#E2E8F0;strokeColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="925" y="340" width="10" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- Msg 1 -->
+        <mxCell id="msg1" value="1. seleccionarConfirmarHorario()" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;strokeColor=#1E293B;strokeWidth=1.5;fontSize=11;fontStyle=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="150" as="sourcePoint" />
+            <mxPoint x="360" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Msg 2 -->
+        <mxCell id="msg2" value="2. confirmarHorario(): booleano" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;strokeColor=#1E293B;strokeWidth=1.5;fontSize=11;fontStyle=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="195" as="sourcePoint" />
+            <mxPoint x="635" y="195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Combined Fragment: alt -->
+        <mxCell id="alt_frame" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=25;fillColor=none;strokeColor=#1B365D;strokeWidth=1.5;fontStyle=1;fontSize=11;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="70" y="240" width="910" height="495" as="geometry" />
+        </mxCell>
+
+        <!-- Guard 1: [totalMaterias >= 1] -->
+        <mxCell id="guard1" value="[totalMaterias &gt;= 1]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#15803D;" vertex="1" parent="1">
+          <mxGeometry x="135" y="245" width="180" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- Msg 3a -->
+        <mxCell id="msg3a" value="3a. generarHorario(): void" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;strokeColor=#15803D;strokeWidth=1.5;fontSize=11;fontStyle=1;fontColor=#15803D;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="645" y="340" as="sourcePoint" />
+            <mxPoint x="925" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Msg 4a (Return) -->
+        <mxCell id="msg4a" value="4a. horarioConsolidado (confirmado = true)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#15803D;strokeWidth=1.5;fontSize=11;fontColor=#15803D;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="925" y="425" as="sourcePoint" />
+            <mxPoint x="645" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Msg 5a -->
+        <mxCell id="msg5a" value="5a. retornarConfirmacion(true)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#15803D;strokeWidth=1.5;fontSize=11;fontColor=#15803D;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="635" y="475" as="sourcePoint" />
+            <mxPoint x="370" y="475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Msg 6a -->
+        <mxCell id="msg6a" value="6a. mostrarVistaMiHorario(bloquesHorarios)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#15803D;strokeWidth=1.5;fontSize=11;fontColor=#15803D;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="520" as="sourcePoint" />
+            <mxPoint x="125" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Alt Divider Line -->
+        <mxCell id="alt_div" value="" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;strokeColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="70" y="555" width="910" height="10" as="geometry" />
+        </mxCell>
+
+        <!-- Guard 2: [totalMaterias == 0] -->
+        <mxCell id="guard2" value="[totalMaterias == 0]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#991B1B;" vertex="1" parent="1">
+          <mxGeometry x="135" y="565" width="180" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- Msg 3b -->
+        <mxCell id="msg3b" value="3b. retornarConfirmacion(false)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#991B1B;strokeWidth=1.5;fontSize=11;fontColor=#991B1B;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="635" y="625" as="sourcePoint" />
+            <mxPoint x="370" y="625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Msg 4b -->
+        <mxCell id="msg4b" value="4b. mostrarAviso(&quot;Seleccione al menos una materia&quot;)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#991B1B;strokeWidth=1.5;fontSize=11;fontColor=#991B1B;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="685" as="sourcePoint" />
+            <mxPoint x="125" y="685" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
