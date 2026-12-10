@@ -47,7 +47,7 @@ En la Unidad 5, Gisel se incorporó al equipo en el rol de Análisis en sustituc
 
 - **Trello:** https://trello.com/b/HIAEtngr/inscribetec.
 - **Actividad principal de U5:** [[ACT-150][U5-E01] Subir archivo E01 terminado](https://trello.com/c/tANxglCX/159-act-150u5-e01-subir-archivo-e01-terminado). – Integración de evidencias de calidad, revisión cruzada y cierre documental del repositorio.
-- **PR individuales U5:** [Isaí Esparza Zavala](), [Drusila](https://github.com/vsisushi72/fis-2026-e03-InscribeTec/pull/33), [Fernando](https://github.com/vsisushi72/fis-2026-e03-InscribeTec/pull/35), [Gisel](https://github.com/vsisushi72/fis-2026-e03-InscribeTec/pull/34).
+- **PR individuales U5:** [Isaí Esparza Zavala](https://github.com/vsisushi72/fis-2026-e03-InscribeTec/pull/37), [Drusila](https://github.com/vsisushi72/fis-2026-e03-InscribeTec/pull/33), [Fernando](https://github.com/vsisushi72/fis-2026-e03-InscribeTec/pull/35), [Gisel](https://github.com/vsisushi72/fis-2026-e03-InscribeTec/pull/34).
 - **Rama de integración U5:** [U5-Rama-integracion](https://github.com/vsisushi72/fis-2026-e03-InscribeTec/tree/U5-Rama-de-integracion/docs).
 - **PR general hacia main:** [Consultar PR del repositorio](https://github.com/vsisushi72/fis-2026-e03-InscribeTec/pulls).
 
