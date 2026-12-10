@@ -19,7 +19,7 @@ Equipo : EQ-08
 - docs/U4/modelos:              diagramas editables (.drawio) del equipo
 - docs/U4/modelos/individuales: diagramas de secuencia individuales (.drawio)
 - gestion/acuerdos:             acuerdos de trabajo del equipo
-- gestion/bitacoras:            bitacoras de cada integrante, organizadas por unidad (U1, U2, U3 y U4)
+- gestion/bitacoras:            bitacoras de cada integrante, organizadas por unidad (U1, U2, U3, U4 y U5)
 
 ## Seguimiento
 
