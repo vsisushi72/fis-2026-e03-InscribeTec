@@ -5,10 +5,10 @@ Equipo : EQ-08
 
 ## Integrantes
 
-- Luis Fernando Villalobos Hernandez 	-	Analisis
-- Drusila Bestabe Flores Chavez 	    - sCordinacion + Documentacion
-- Isai Esparza Zavala 	              - QA
-- Britany Gisell Olivares Mendez 	    - Desarrollo 
+- Luis Fernando Villalobos Hernandez 	-	Desarrollo
+- Drusila Bestabe Flores Chavez 	    - QA
+- Isai Esparza Zavala 	              - Cordinacion + Documentacion
+- Britany Gisell Olivares Mendez 	    - Analisis 
 
 ## Organizacion 
 
